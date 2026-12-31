@@ -29,6 +29,8 @@ rebind("SUPER + SHIFT + S", "Slack", scripts .. [[toggle-special-workspace slack
 rebind("SUPER + SHIFT + C", "WhatsApp", scripts .. [[toggle-special-workspace whatsapp && omarchy-launch-or-focus-webapp WhatsApp "https://web.whatsapp.com/"]])
 rebind("SUPER + ALT + SHIFT + C", "Discord", scripts .. [[toggle-special-workspace discord && omarchy-launch-or-focus-webapp Discord "https://discord.com/channels/@me"]])
 rebind("SUPER + SHIFT + CTRL + G", "Google Messages", [[omarchy-launch-or-focus-webapp "Google Messages" "https://messages.google.com/web/conversations"]])
+hl.unbind("SUPER + SHIFT + X")
+hl.unbind("SUPER + SHIFT + ALT + X")
 
 -- Windows
 rebind("SUPER + H", "Focus left", hl.dsp.focus({ direction = "l" }))
